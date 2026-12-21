@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mind Tools — Free Browser Calculators, Self-Tests &amp; Name Generators</title>
+<meta name="description" content="Mind Tools is a free collection of 24 browser tools: a loan &amp; mortgage calculator, compound interest &amp; FIRE calculator, debt snowball planner, sleep cycle calculator, typing speed test, text case converter, Korean name card generator, saju calculator and more. No sign-up, nothing you type leaves your device.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0b1020">
+<link rel="canonical" href="https://xhakr007-stack.github.io/">
+<meta property="og:site_name" content="Mind Tools">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mind Tools — 24 free calculators, self-tests &amp; generators">
+<meta property="og:description" content="Free browser tools for your money, your name, your head and your habits. No sign-up, and nothing you type leaves your device.">
+<meta property="og:url" content="https://xhakr007-stack.github.io/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mind Tools — 24 free calculators, self-tests &amp; generators">
+<meta name="twitter:description" content="Free browser tools for your money, your name, your head and your habits. No sign-up, nothing you type leaves your device.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235b4bff'/%3E%3Cpath d='M16 7l2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-2.9-5.4 2.9 1.2-6L7.3 13.4l6.1-.8z' fill='%23ffffff' opacity='.95'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f6f7fb; --surface:#ffffff; --ink:#101528; --body:#3c4660; --muted:#6d7791;
+    --line:#e4e8f2; --brand:#5b4bff; --brand-dark:#4436e0; --soft:#eef0ff;
+    --radius:18px; --shadow:0 1px 2px rgba(16,21,40,.05),0 18px 40px -26px rgba(16,21,40,.35);
+    --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.65;-webkit-text-size-adjust:100%}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{width:min(960px,100% - 36px);margin-inline:auto}
+  .top{background:#0b1020;color:#eef1fb;padding:12px 0}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .brand{color:#eef1fb;font-weight:800;display:flex;align-items:center;gap:9px;font-size:17px}
+  .brand:hover{text-decoration:none}
+  .brand i{width:26px;height:26px;border-radius:7px;background:#3b82f6;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-style:normal;font-weight:800;font-size:14px}
+  .top nav a{color:#c7d2fe;font-size:.92rem;white-space:nowrap}
+  .hero{padding:56px 0 32px;text-align:center}
+  .hero h1{font-size:clamp(30px,6vw,50px);line-height:1.12;letter-spacing:-.02em;margin:0 0 14px}
+  .hero p{color:var(--body);font-size:clamp(16px,2.4vw,19px);max-width:620px;margin:0 auto 26px}
+  .btn{display:inline-block;background:var(--brand);color:#fff;font-weight:800;font-size:17px;padding:15px 26px;border-radius:14px;box-shadow:var(--shadow)}
+  .btn:hover{background:var(--brand-dark);text-decoration:none}
+  .hero small{display:block;color:var(--muted);margin-top:14px;font-size:13.5px}
+  main section{margin:26px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+  h2{font-size:clamp(21px,3.4vw,27px);letter-spacing:-.01em;margin:0}
+  .sec-head a{font-weight:700;font-size:14px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+  .card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow);color:inherit}
+  .card:hover{text-decoration:none;border-color:#c9c3ff;transform:translateY(-1px)}
+  .chip{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:var(--soft);color:var(--brand-dark)}
+  .card h3{font-size:17px;margin:10px 0 6px;color:var(--ink)}
+  .card p{margin:0;color:var(--body);font-size:14px;line-height:1.55}
+  .card .go{display:inline-block;margin-top:12px;font-size:13.5px;font-weight:700;color:var(--brand-dark)}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;box-shadow:var(--shadow)}
+  .panel h2{margin-bottom:10px}
+  .panel p{color:var(--body);margin:0 0 12px}
+  .panel p:last-child{margin-bottom:0}
+  .panel ul{margin:0;padding-left:20px;color:var(--body)}
+  .panel li{margin:6px 0}
+  .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .links a{background:var(--soft);color:var(--brand-dark);font-weight:700;padding:10px 14px;border-radius:12px;font-size:14.5px}
+  footer.pg{margin:40px 0 0;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center}
+  footer.pg a{font-weight:600}
+  @media(max-width:520px){.hero{padding:38px 0 22px}.panel{padding:20px 16px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><i>M</i> Mind Tools</a>
+    <nav aria-label="Main"><a href="mind-tools/">All 24 free tools →</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Free tools that run right in your browser</h1>
+    <p>Mind Tools is a collection of 24 calculators, self-tests and generators — a loan &amp; mortgage calculator, compound interest &amp; FIRE planner, sleep cycle calculator, typing speed test, text case converter, Korean name card generator and more.</p>
+    <a class="btn" href="mind-tools/">Open Mind Tools — 24 free tools →</a>
+    <small>No sign-up · No downloads · Nothing you type leaves your device</small>
+  </section>
+
+  <section aria-labelledby="popular">
+    <div class="sec-head">
+      <h2 id="popular">Popular tools</h2>
+      <a href="mind-tools/">See all 24 tools →</a>
+    </div>
+    <div class="cards">
+      <a class="card" href="mind-tools/loan-mortgage-calculator.html">
+        <span class="chip">Money</span>
+        <h3>Loan &amp; Mortgage Calculator</h3>
+        <p>Monthly payment, total interest, payoff time and how much extra monthly payments save you.</p>
+        <span class="go">Calculate my loan →</span>
+      </a>
+      <a class="card" href="mind-tools/compound-interest-fire-calculator.html">
+        <span class="chip">Money</span>
+        <h3>Compound Interest &amp; FIRE Calculator</h3>
+        <p>See how monthly investing grows over time, and the month your portfolio would hit your FIRE number.</p>
+        <span class="go">Open calculator →</span>
+      </a>
+      <a class="card" href="mind-tools/debt-snowball-calculator.html">
+        <span class="chip">Money</span>
+        <h3>Debt Snowball Calculator</h3>
+        <p>List your balances and minimums, add an extra payment, and see your debt-free month and total interest.</p>
+        <span class="go">Plan my payoff →</span>
+      </a>
+      <a class="card" href="mind-tools/text-case-converter.html">
+        <span class="chip">Skills</span>
+        <h3>Text Case Converter</h3>
+        <p>Convert text to UPPERCASE, lowercase, Title Case, camelCase, snake_case and more — then copy or download it.</p>
+        <span class="go">Fix my text case →</span>
+      </a>
+      <a class="card" href="mind-tools/english-typing-speed-test.html">
+        <span class="chip">Skills</span>
+        <h3>English Typing Speed Test</h3>
+        <p>Type a short passage and watch your words per minute and accuracy update live.</p>
+        <span class="go">Measure my WPM →</span>
+      </a>
+      <a class="card" href="mind-tools/sleep-cycle-calculator.html">
+        <span class="chip">Sleep</span>
+        <h3>Sleep Cycle &amp; Wake-Up Calculator</h3>
+        <p>Enter a bedtime or wake-up time and get the times that land at the end of a 90-minute sleep cycle.</p>
+        <span class="go">Plan my sleep →</span>
+      </a>
+      <a class="card" href="mind-tools/your-name-in-hangul.html">
+        <span class="chip">Name</span>
+        <h3>Your Name in Hangul</h3>
+        <p>Turn your name into a Korean Hangul name card with a red seal, ready to save and share.</p>
+        <span class="go">Make my name card →</span>
+      </a>
+      <a class="card" href="mind-tools/red-flag-calculator.html">
+        <span class="chip">Relationships</span>
+        <h3>Dating Red Flag Score</h3>
+        <p>Ten honest questions about texting, jealousy and boundaries turn into a 0–100 red flag score.</p>
+        <span class="go">Take the quiz →</span>
+      </a>
+    </div>
+  </section>
+
+  <section aria-labelledby="about" class="panel">
+    <h2 id="about">About Mind Tools</h2>
+    <p>Mind Tools is a small library of free, single-page tools for everyday questions: what will my loan really cost, how fast do I type, what case is this heading supposed to be in, what does my name look like in Korean, and when should I go to bed to wake up rested.</p>
+    <p>Every tool runs entirely in your own browser. There is no account to create, nothing to install, and no server receiving the numbers or text you enter — open a page, get your answer, and close the tab. The tools are free to use and supported by advertising.</p>
+    <p>New tools are added over time. The full, up-to-date list always lives on the <a href="mind-tools/">Mind Tools hub</a>.</p>
+  </section>
+
+  <section aria-labelledby="privacy" class="panel">
+    <h2 id="privacy">Privacy</h2>
+    <ul>
+      <li><strong>What you type stays on your device.</strong> Calculators and converters on this site run with JavaScript in your browser. The amounts, text and answers you enter are not sent to us or stored on a server.</li>
+      <li><strong>No sign-up.</strong> We do not ask for your name, email address or phone number to use any tool.</li>
+      <li><strong>Advertising.</strong> This site may show ads served by Google AdSense. Google and its partners may use cookies to serve ads based on your visits to this and other websites. You can manage or opt out of personalised advertising in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>, and read how Google uses information from sites that use its services at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com</a>.</li>
+      <li><strong>Not professional advice.</strong> The financial, sleep, health and relationship tools are for education and self-reflection. Results are estimates based on the numbers you enter and are not financial, medical or psychological advice.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="more" class="panel">
+    <h2 id="more">More from us</h2>
+    <div class="links">
+      <a href="love-quiz/">Love Survival Quiz</a>
+      <a href="realestate-calc/">Real Estate Calc (한국 부동산 계산기)</a>
+      <a href="https://xhakr.gumroad.com" target="_blank" rel="noopener">Ebooks &amp; guides</a>
+    </div>
+  </section>
+</main>
+
+<footer class="pg">
+  <div class="wrap">© 2026 Mind Tools · Free to use, no sign-up, nothing you type leaves your device · <a href="mind-tools/">All tools</a></div>
+</footer>
+</body>
+</html>
