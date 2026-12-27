@@ -118,6 +118,7 @@ ul{margin:0;padding:0}
 .checked{font-size:.77rem;color:var(--muted);letter-spacing:.02em}
 .exp-link{font-size:.9rem;font-weight:650;color:var(--navy);text-decoration:none;border-bottom:1.5px solid var(--gold-line);padding-bottom:1px}
 .exp-link:hover{color:var(--gold-ink)}
+.ad-tag{display:inline-block;margin-left:4px;padding:0 6px;border:1px solid var(--gold-line);border-radius:999px;font-size:.68rem;font-weight:700;letter-spacing:.08em;line-height:1.55;text-transform:uppercase;color:var(--gold-ink);vertical-align:1px;white-space:nowrap}
 .sec-note{margin-top:20px;font-size:.86rem;color:var(--muted);max-width:78ch}
 
 /* ---------- Starter band (dark) ---------- */
